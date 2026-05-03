@@ -1,0 +1,8 @@
+packages:
+  - 'api-server'
+  - 'fracture-planner'
+  - 'packages/*'
+allowBuilds:
+  better-sqlite3: false
+  es5-ext: false
+  esbuild: false

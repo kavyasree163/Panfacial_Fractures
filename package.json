@@ -1,0 +1,19 @@
+{
+  "name": "fracture-planner-workspace",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "api": "pnpm --filter @workspace/api-server run dev",
+    "app": "pnpm --filter @workspace/fracture-planner run dev",
+    "install:all": "pnpm install"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "19.1.0",
+      "react-dom": "19.1.0"
+    }
+  },
+  "devDependencies": {
+    "typescript": "~5.4.5"
+  }
+}

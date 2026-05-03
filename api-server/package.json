@@ -1,0 +1,31 @@
+{
+  "name": "@workspace/api-server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch ./src/index.ts",
+    "build": "tsx ./build.ts",
+    "start": "node dist/index.cjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "@workspace/db": "workspace:*",
+    "@workspace/api-zod": "workspace:*",
+    "@workspace/integrations-openai-ai-server": "workspace:*",
+    "drizzle-orm": "^0.30.10",
+    "express": "^5",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/express": "^5.0.6",
+    "@types/cors": "^2.8.19",
+    "@types/cookie-parser": "^1.4.10",
+    "esbuild": "^0.27.3",
+    "tsx": "^4.7.1",
+    "typescript": "~5.4.5"
+  }
+}
